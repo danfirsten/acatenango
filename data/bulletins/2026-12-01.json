@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-01.pdf",
+  "fetchedAt": "2026-12-02T12:38:27.020Z",
+  "raw": "SVUME\nBOLETIN VULCANOLÓGICO DIARIO (6353\nGUATEMALA\n1 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\nMEMES  —ceocrárica:\nAS AA 14? 28' 54 Latitud N;\nAa 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\nA ES Condiciones atmosféricas:\nA ” SN » Y\nE Despejado\n- \"ES Me e\n2 \"O N Viento:\ny de od Y Del Norte\nio OPIRATA oy, Precipitación pluvial:\nBOM aaa 200 A NS 7 E EN Sn e e 0.0 mm\nMorfología: , o\nEstrato volcán compuesto Acceda a las cámaras de vigilancia\nvolcánica en el siguiente enlace:\ná 5 https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: á oa a\n> volcanica/\nVulcaniana\nActividad\nLa actividad del volcán de Fuego se caracteriza por explosiones de intensidad débil, moderada y fuerte, con una\nfrecuencia de 3 a 5 por hora. Estas generan columnas de gases y ceniza que alcanzan alturas de entre 4,200 y\n4,700 msnm, dispersándose hacia el sur, sureste hasta aproximadamente 25 km, debido a la acción de los\nvientos en altura. Las explosiones producen retumbos y ondas de choque, mientras que las avalanchas\ndescienden por los flancos sur, oeste y suroeste. También se reporta caída de ceniza en las comunidades de El\nZapote, Osuna, Rochela, Ceilan, El Porvenir, El Rodeo, Siquinala y comunidades cercanas. Se recomienda\ntomar precauciones al transitar por los pasos vehiculares sobre los cauces de los ríos, debido a la posibilidad de\nlluvias durante la tarde y noche. Asimismo, se aconseja no permanecer en la meseta ni en sus alrededores, por el\nriesgo de impacto de proyectiles balísticos.\ne, | Ministerio de\nEF y Comunicaciones, Ñ . . ' ' ' . y\na , e Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\nsr | Vivien\nATEMP\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 3,
+      "max": 5
+    },
+    "ashColumnMasl": {
+      "min": 4200,
+      "max": 4700
+    },
+    "driftKm": 25,
+    "driftDirections": [
+      "SE",
+      "S"
+    ],
+    "drainages": [],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "shockwaves",
+      "avalanches",
+      "ashfall"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": [
+      "El Porvenir",
+      "Ceilán",
+      "El Rodeo"
+    ]
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
