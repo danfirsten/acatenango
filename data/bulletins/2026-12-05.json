@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-05.pdf",
+  "fetchedAt": "2026-12-05T21:59:44.364Z",
+  "raw": "YSN UM\nBOLETIN VULCANOLOGICO DIARIO (637\nGUATEMALA\n5 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\ne 2 GEOGRÁFICA:\nPAS o AA 14? 28' 54 Latitud N;\nAa 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\nSs 1.2 ... zo\nE, E Condiciones atmosféricas:\ne po Vo Despejado\n| Viento:\n25\n' y Del Este\n0% Precipitación pluvial:\n0.5 mm\nMorfología: , o\nEstrato volcán compuesto Acceda a las cámaras de vigilancia\nvolcánica en el siguiente enlace:\nA 0 https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: á oa a\n> volcanica/\nVulcaniana\nActividad\nEl Observatorio del Volcán de Fuego (OVFGO) reporta que, durante la noche y madrugada, se observó actividad\nexplosiva en el cráter, con una frecuencia de 3 a 4 explosiones por hora, de características débiles y moderadas.\nEstas generan columnas de gases y ceniza con alturas de entre 4,200 y 4,700 msnm, que se dispersan hacia el\noeste y noroeste, alcanzando aproximadamente 20 km de distancia, influenciadas por los vientos superiores. Esta\nactividad en ocasiones produce retumbos, sonidos similares a locomotora de tren y avalanchas de material\nvolcánico que descienden por las barrancas Las Lajas, Ceniza y Seca. Asimismo, se reporta caída de ceniza en las\ncomunidades de Panimaché, Morelia, Santa Sofía, Sangre de Cristo, San Pedro Yepocapa y sectores aledaños. Se\nrecomienda mantener precaución al transitar por los pasos vehiculares sobre los cauces de los ríos, debido a la\nposibilidad de lluvias durante la tarde y noche. Además, se recomienda evitar permanecer en la meseta y sus\nalrededores por el riesgo de impacto de fragmentos balísticos.\nsE, | Ministerio de\nEF y Comunicaciones, Ñ . . ' ' y . y\n3 : e Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\nparos vien\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 3,
+      "max": 4
+    },
+    "ashColumnMasl": {
+      "min": 4200,
+      "max": 4700
+    },
+    "driftKm": 20,
+    "driftDirections": [
+      "NW",
+      "W"
+    ],
+    "drainages": [
+      "Seca",
+      "Ceniza",
+      "Las Lajas"
+    ],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "avalanches",
+      "ashfall"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": [
+      "Morelia",
+      "Santa Sofía",
+      "Sangre de Cristo",
+      "San Pedro Yepocapa"
+    ]
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
