@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-07.pdf",
+  "fetchedAt": "2026-12-08T03:45:44.221Z",
+  "raw": "¿SST\nBOLETIN VULCANOLOÓGICO DIARIO (6357\nGUATEMALA\n7 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\ne 2 GEOGRÁFICA:\nA e AA 14\" 28” 54 Latitud N;\nAa 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\n(62) eS Condiciones atmosféricas:\nVr Despejado\npa \" 0» Viento:\na 9 DelEste\ne e «e 0% Precipitación pluvial:\nMorfología: , o\nEstrato volcán compuesto Acceda a las cámaras de vigilancia\nvolcánica en el siguiente enlace:\nA dd https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: á ¡ele s\nVulcaniana\nActividad\nDurante la noche y madrugada se registró desgasificación de color gris claro a una altura de 4300\nmsnm. Se registran entre 2 a 5 explosiones por hora de características débiles y moderadas, que\nelevan columnas de gases y ceniza a alturas de 4300 a 4800 msnm (14107 - 15748 pies) las cuales se\ndesplazan hacia el oeste y levemente al noroeste.\nAlgunas explosiones generan sonidos, retumbos y ondas de choque débiles. Por la noche se observan\npulsos incandescentes, generando caída de material ardiente alrededor del cráter, encauzándose en\nlas barrancas Seca, Taniluya, Ceniza, Las Lajas, Honda y otras, en ocasiones llegando hasta el límite de\nla vegetación.\nsE, | Ministerio de\nEF y Comunicaciones, . . . ' ' y . '\n¿ (3) E tera Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\narmor | Vivien\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 2,
+      "max": 5
+    },
+    "ashColumnMasl": {
+      "min": 4300,
+      "max": 4800
+    },
+    "driftKm": null,
+    "driftDirections": [
+      "NW",
+      "W"
+    ],
+    "drainages": [
+      "Seca",
+      "Ceniza",
+      "Taniluyá",
+      "Las Lajas",
+      "Honda"
+    ],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "shockwaves",
+      "degassing",
+      "incandescence"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": []
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
