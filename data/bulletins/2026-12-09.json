@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-09.pdf",
+  "fetchedAt": "2026-12-10T05:13:15.693Z",
+  "raw": "YSNUMA\nBOLETIN VULCANOLOGICO DIARIO (633%\nE\nGUATEMALA\n9 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\nMEMES —ceocrárica:\nPAS o AA 14? 28' 54 Latitud N;\nAn 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\n| : —= ”\n% Vr Despejado\nViento:\n: nm\nA di (y Precipitación ploviak\nE 0 mm\nMorfología: , ON\nEstrato volcán compuesto Acceda a las cámaras de vigilancia\nvolcánica en el siguiente enlace:\nA da https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: á ea a\n> volcanica/\nVulcaniana\nActividad\nDurante la noche y la madrugada se registraron entre O y 2 explosiones por hora, de características débiles a\nmoderadas, acompañadas de columnas de ceniza con alturas entre 4,200 y 4,500 msnm, las cuales se dispersaron\nhacia el oeste y suroeste del complejo volcánico hasta una distancia aproximada de 35 km. Asimismo, se observaron\navalanchas por los flancos oeste, suroeste y sur, en las que algunos bloques alcanzaron la vegetación. Debido a la\nactividad descrita, es peligroso permanecer en la meseta por el riesgo de caída de material balístico.\nse 2 e, | Ministerio de\n$ y Comunicaciones, Ñ . . y ' y . '\n3 : e Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\narcas | Vivien\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 2,
+      "max": 2
+    },
+    "ashColumnMasl": {
+      "min": 4200,
+      "max": 4500
+    },
+    "driftKm": 35,
+    "driftDirections": [
+      "SW",
+      "W"
+    ],
+    "drainages": [],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "avalanches"
+    ],
+    "sky": null,
+    "ashfallCommunities": []
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
