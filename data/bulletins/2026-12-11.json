@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-11.pdf",
+  "fetchedAt": "2026-12-12T07:12:35.045Z",
+  "raw": "YSN UM,\nBOLETIN VULCANOLOGICO DIARIO (637\n=Y\nGUATEMALA\n11 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\ne 2d GEOGRÁFICA:\nPAS o AA 14? 28' 54 Latitud N;\nas 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\nE) + eS Condiciones atmosféricas:\nVr Despejado\nViento:\nAICA O) Del Noreste\no DS\nA bes 0% Precipitación pluvial:\nMorfología: accdaall : di\nEstrato volcán compuesto cceda a las camaras de vigilancia\nvolcánica en el siguiente enlace:\na a https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: vane\nVulcaniana\nActividad\nLa actividad del volcán de Fuego se describe con base en la red de monitoreo del INSIVUMEH. Durante la\nnoche y la madrugada se registró desgasificación débil a moderada, de color gris, y un promedio de 3\nexplosiones débiles a moderadas por hora, que elevan columnas de gas y ceniza hasta 4500 msnm. Algunas\nexplosiones podrían generar retumbos débiles a moderados y vibraciones en techos de viviendas cercanas al\nvolcán. La ceniza se dispersa hasta 15 km hacia el suroeste. Debido a los cambios en la dirección del viento, la\ndispersión podría variar hacia el noroeste durante el día.\nLas cámaras de vigilancia registraron pulsos incandescentes de 100 a 300 metros sobre el cráter, acompañados\nde caída de material volcánico incandescente a su alrededor, el cual se encauza principalmente hacia las\nbarrancas El Jute, Las Lajas, Ceniza y Seca, y en ocasiones llega hasta el límite de la vegetación.\nsE, | Ministerio de\nEF y Comunicaciones, . Ñ . y ' y . y\n3 S terio Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\nsr | Vivien\nATEMP\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 3,
+      "max": 3
+    },
+    "ashColumnMasl": {
+      "min": 4500,
+      "max": 4500
+    },
+    "driftKm": 15,
+    "driftDirections": [
+      "SW",
+      "NW"
+    ],
+    "drainages": [
+      "Seca",
+      "Ceniza",
+      "Las Lajas",
+      "El Jute"
+    ],
+    "incandescenceM": {
+      "min": 100,
+      "max": 300
+    },
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "degassing",
+      "incandescence"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": []
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
