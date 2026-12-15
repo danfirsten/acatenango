@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-14.pdf",
+  "fetchedAt": "2026-12-15T11:39:04.055Z",
+  "raw": "YSN UM\nBOLETÍN VULCANOLÓGICO DIARIO q)\n=Y\nGUATEMALA\n14 de diciembre de 2026 VO LC ES N D E\n; LOCALIZACIÓN EAN\ne 2d GEOGRÁFICA:\nPAS o AA 14? 28' 54 Latitud N;\nAra 7,7 90252'54 Longitud W\nmE Altura: 3763 msnm\n(2=) eS Condiciones atmosféricas:\nj Vr Parcialmente Nublado\n0 Viento:\no) Del Sur\n0% Precipitación pluvial:\n0.0 mm\nMorfología: A dinos\nEstrato volcán compuesto cceda a las camaras de vigilancia\nvolcánica en el siguiente enlace:\nZ la https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: seleanical\nVulcaniana\nActividad\nDurante la noche y la madrugada se registró desgasificación débil a moderada, con fumarolas que\nalcanzaron aproximadamente 300 metros sobre el cráter y se dispersaron hacia el norte y noreste.\nLa actividad explosiva se mantuvo entre 3 y 5 explosiones débiles y moderadas por hora, generando\ncolumnas de ceniza entre 4300 y 4800 msnm, que se desplazaron hacia el norte y noreste.\nAlgunas explosiones estuvieron acompañadas de retumbos, ondas de choque y sonidos similares a\nlocomotoras con corta duración, asociados a la expulsión continua de gases. También se observaron\npulsos incandescentes que se elevaron hasta 200 metros sobre el cráter, acompañados de\navalanchas débiles. Asimismo, se registró caída de material incandescente alrededor del cráter, el\ncual se encauza hacia las barrancas Ceniza, Taniluyá, Seca, Santa Teresa, Trinidad y Las Lajas, en\nocasiones descendiendo hasta el límite de la vegetación.\nsE, | Ministerio de\n$ y Comunicaciones, Ñ . . y ' y . y\n3 , (eri Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\nero | Vivien\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 3,
+      "max": 5
+    },
+    "ashColumnMasl": {
+      "min": 4300,
+      "max": 4800
+    },
+    "driftKm": null,
+    "driftDirections": [
+      "NE",
+      "N"
+    ],
+    "drainages": [
+      "Seca",
+      "Ceniza",
+      "Trinidad",
+      "Las Lajas",
+      "Santa Teresa"
+    ],
+    "incandescenceM": {
+      "min": 200,
+      "max": 200
+    },
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "shockwaves",
+      "avalanches",
+      "degassing",
+      "incandescence"
+    ],
+    "sky": "partlyCloudy",
+    "ashfallCommunities": []
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
