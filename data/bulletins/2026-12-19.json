@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-19.pdf",
+  "fetchedAt": "2026-12-19T18:44:00.611Z",
+  "raw": "SUMA\nBOLETIN VULCANOLOGICO DIARIO (63%\nGUATEMALA\n19 de diciembre de 2026 VO LC 24 N D E\n; LOCALIZACIÓN EAN\ne 2 GEOGRÁFICA:\nAS AA 14? 28' 54 Latitud N;\nAa ¿e 90252'54 Longitud W\nmE Altura: 3763 msnm\nA ES Condiciones atmosféricas:\nA ” SN » Y\nA Despejad\n| > om DAR espejado\ngas : Y Viento:\ne sn O Del Este, Sureste\nci O A o, Precipitación pluvial:\nse ERRE PA a 0 da | e 0) 70\n20.de hoviembre de 2026: 9442. OR Pe o e AS e 0.0 mm\nMorfología: , o\nEstrato volcán compuesto Acceda a las cámaras de vigilancia\nvolcánica en el siguiente enlace:\nE 5 https://insivumeh.gob.gt/camaras-de-vigilancia-\nY Tipo de actividad: d q0n gn 9\nE volcanica/\nVulcaniana\nActividad\nLa actividad del volcán de Fuego mantiene explosiones caracterizadas como débiles, moderadas y\nalgunas fuertes, expulsando columnas de gases y ceniza con alturas de 4,200 y 4,700 msnm,\ndesplazándose al oeste, noroeste a una distancia aproximada de 20 a 25 km. Algunas de estas\nexplosiones fueron acompañadas de retumbos, ondas de choque y avalanchas de material volcánico\nque descendieron por las barrancas Las Lajas, Ceniza y Seca. Se reportó caída de ceniza en las\ncomunidades de Morelia, Santa Sofía, Panimache, Palo Verde, Sangre de Cristo, San Pedro\nYepocapa y sectores aledaños. Se recomienda evitar permanecer en la meseta y sus alrededores\ndebido al riesgo de impacto de fragmentos balísticos.\ne, | Ministerio de\nEF y Comunicaciones, Ñ . . ' ' ' . y\na , e Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\nero | Vivien\n",
+  "parsed": {
+    "explosionsPerHour": null,
+    "ashColumnMasl": {
+      "min": 4200,
+      "max": 4700
+    },
+    "driftKm": 25,
+    "driftDirections": [
+      "NW",
+      "W"
+    ],
+    "drainages": [
+      "Seca",
+      "Ceniza",
+      "Las Lajas"
+    ],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "shockwaves",
+      "avalanches",
+      "ashfall"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": [
+      "Morelia",
+      "Santa Sofía",
+      "Sangre de Cristo",
+      "San Pedro Yepocapa"
+    ]
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
