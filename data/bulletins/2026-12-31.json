@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "source": "insivumeh",
+  "url": "https://insivumeh.gob.gt/wp-content/uploads/2026/12/BVD-2026-12-31.pdf",
+  "fetchedAt": "2026-12-31T21:01:19.028Z",
+  "raw": "YSN UM,\nBOLETIN VULCANOLOGICO DIARIO (62%\nGUATEMALA\n31 de diciembre de 2026 VO LC Á N D E\n; LOCALIZACIÓN\ne 2d GEOGRÁFICA:\nPAS o AA 14? 28' 54 Latitud N;\nas 4% 90252'54 Longitud W\nmE Altura: 3763 msnm\nES a 7 Ñ 1) ... rs .\ny ==> El ¡On Condiciones atmosféricas:\nEye o Y\na nV Despejado\n> E Viento:\n—E y) Del Norte\n> A ER Gi Y O % Precipitación pluvial:\nMorfología: A A\nEstrato volcán compuesto cceda a las camaras de vigilancia\nvolcánica en el siguiente enlace:\na a https://insivumeh.gob.gt/camaras-de-vigilancia-\nTipo de actividad: vane\nVulcaniana\nActividad\nSe observa desgasificación débil sobre el cráter, alcanzando alturas de 500 metros y dispersándose sur. Se registran\nexplosiones débiles y moderadas a un ritmo de 2 a 4 por hora, generando columna de gas y ceniza que alcanzan los\n4800 msnm. La ceniza se dispersa de 10 a 20 km en dirección sur. Caída de ceniza fina en comunidades ubicadas en\nel flanco sur. También se observan balísticos y descenso de material volcánico incandescente producto de las\nexplosiones, hacia los flancos oeste, sur y suroeste, llegando incluso hasta la vegetación. Asimismo, la actividad\nexplosiva genera retumbos, ondas de choque y sonidos similares a turbina de avión debido al gas expulsado de\nforma continua. Durante al noche y madrugada es posible observar incandescencia que permanece en el cráter y\nque también se denota como pulsos incandescentes alcanzando alturas de 100 a 300 metros.\nsE, | Ministerio de\nEF y Comunicaciones, . Ñ . y ' y . y\n3 S terio Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología\neo | Vivien\nATEMP\n",
+  "parsed": {
+    "explosionsPerHour": {
+      "min": 2,
+      "max": 4
+    },
+    "ashColumnMasl": {
+      "min": 4800,
+      "max": 4800
+    },
+    "driftKm": 20,
+    "driftDirections": [
+      "S"
+    ],
+    "drainages": [],
+    "incandescenceM": null,
+    "lavaFlowM": null,
+    "phenomena": [
+      "explosions",
+      "rumbling",
+      "shockwaves",
+      "ashfall",
+      "degassing",
+      "incandescence"
+    ],
+    "sky": "clear",
+    "ashfallCommunities": []
+  },
+  "parserVersion": 8,
+  "warnings": []
+}
